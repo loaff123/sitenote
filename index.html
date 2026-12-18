@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#122639">
+  <meta name="description" content="Take room-by-room notes and photos during an inspection. Export a printable condition report on your device.">
+  <title>SiteNote · Site inspections</title>
+  <link rel="icon" href="mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="report.css">
+  <script defer src="core.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="dialog"></dialog>
+  <input id="json" type="file" accept=".json,application/json" hidden>
+  <input id="photo" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+  <div id="message" role="status"></div>
+  <div id="print"></div>
+  <noscript>Enable JavaScript to use SiteNote.</noscript>
+</body>
+</html>

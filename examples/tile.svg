@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 300">
+  <title>Illustration of a cracked kitchen tile</title>
+  <defs>
+    <linearGradient id="tile" x2="0.12" y2="1"><stop stop-color="#ddd9ce"/><stop offset="1" stop-color="#f5f1e8"/></linearGradient>
+    <linearGradient id="tap"><stop stop-color="#4f6269"/><stop offset=".23" stop-color="#edf0ee"/><stop offset=".45" stop-color="#c0cacb"/><stop offset=".89" stop-color="#536368"/><stop offset="1" stop-color="#879295"/></linearGradient>
+    <pattern id="wall" patternUnits="userSpaceOnUse" width="175" height="112" x="12" y="12">
+      <rect width="175" height="112" fill="#afa99d"/>
+      <rect width="169" height="106" x="2" y="2" rx="3" fill="url(#tile)" stroke="#fff" stroke-width="2"/>
+      <path fill="#fff" opacity=".18" d="M4 5h128L48 104H4z"/>
+    </pattern>
+  </defs>
+  <rect width="430" height="300" fill="url(#wall)"/>
+  <path d="M211 125l15 8 2 30 31 9-2 13 21 18 29 3-6 7 12 21m-55-49-13 7-11 19m-6-48 6-9-4-12" fill="none" stroke="#364552" stroke-linejoin="round" stroke-width="2.8"/>
+  <path d="M180 190C157 97 302 86 340 159s-53 122-126 66c-53-40-29-102 34-108" fill="none" stroke="#e75120" stroke-width="8" stroke-linecap="round"/>
+  <path fill="#a99b87" d="M0 266h430v34H0z"/><path fill="#d6c8b8" d="M0 273h430v27H0z"/>
+  <path d="M52 308V154a42 42 0 0 1 84 0v28" fill="none" stroke="#495d62" stroke-width="29"/>
+  <path d="M52 308V154a42 42 0 0 1 84 0v28" fill="none" stroke="url(#tap)" stroke-width="26"/>
+  <path d="M45 259V153a42 42 0 0 1 80-16" fill="none" stroke="#fff" opacity=".7" stroke-width="4"/>
+  <rect x="120" y="168" width="32" height="24" rx="3" fill="url(#tap)"/><rect x="33" y="243" width="38" height="60" rx="4" fill="url(#tap)"/>
+</svg>

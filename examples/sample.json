@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "sample": true,
+  "site": "Harbour Apartments",
+  "client": "Rowan Studio",
+  "address": "Unit 04, Fitzroy VIC",
+  "date": "2026-12-12",
+  "ref": "SN-024",
+  "areas": [
+    {
+      "name": "Kitchen",
+      "items": [
+        {
+          "name": "Cabinet doors",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Splashback & tiles",
+          "state": "issue",
+          "note": "Hairline crack in the tile above the sink. Replace before handover.",
+          "photo": "illustration"
+        },
+        {
+          "name": "Sink & taps",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Benchtop",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "name": "Bathroom",
+      "items": [
+        {
+          "name": "Shower screen",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Basin & vanity",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Floor tiles",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Towel rails",
+          "state": "na",
+          "note": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "name": "Living room",
+      "items": [
+        {
+          "name": "Walls & paint",
+          "state": "issue",
+          "note": "Paint scuff next to the balcony door. Touch up the wall.",
+          "photo": ""
+        },
+        {
+          "name": "Flooring",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Windows",
+          "state": "pass",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Blinds",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        }
+      ]
+    },
+    {
+      "name": "Entry",
+      "items": [
+        {
+          "name": "Door & lock",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Intercom",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Skirting boards",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        },
+        {
+          "name": "Keys handed over",
+          "state": "open",
+          "note": "",
+          "photo": ""
+        }
+      ]
+    }
+  ]
+}

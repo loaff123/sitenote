@@ -1,0 +1,25 @@
+.report{font:14px/1.5 Arial,"Microsoft YaHei",sans-serif;background:white;color:#14283b;margin:auto;max-width:190mm;padding:10mm;overflow-wrap:anywhere}
+.report header{border-bottom:3px solid #14283b;padding-bottom:7px;margin-bottom:18px;font-size:15px}
+.report header b{font-size:23px;margin-right:12px;letter-spacing:-1px}
+.report header span{float:right;font:14px/32px monospace}
+.report h1{font-size:25px;letter-spacing:-.6px;margin:4px 0 0}
+.report p{margin:2px 0 12px}
+.report .totals{display:flex;flex-wrap:wrap;gap:8px 20px;border:1px solid #c5cdd3;padding:10px}
+.report h2{font-size:16px;margin:14px 0 0;border-bottom:1.5px solid #122639;padding-bottom:3px;break-after:avoid}
+.report .line{display:grid;grid-template-columns:32% 18% 1fr;break-inside:avoid;padding:5px 0;border-bottom:1px solid #d5dde2;align-items:start}
+.report .line>*{padding-right:6px;white-space:pre-wrap}
+.report figure{margin:5px 0 0;break-inside:avoid}
+.report figcaption{font-size:10px}
+.report img{max-width:100%;max-height:100px;vertical-align:bottom}
+.report .issue,.report>strong{color:#b03a08}
+.report .open{color:#516273}
+.report .pass{color:#146451}
+@page{size:A4 portrait;margin:14mm}
+@media print{
+  body{margin:0;background:white}
+  #app,#dialog,#message{display:none!important}
+  #print{display:block!important}
+  .report{font-size:10pt;padding:0;max-width:none}
+  .report h2{font-size:12pt}
+  .report .line{padding:4px 0}
+}
