@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const C = SiteNote;
 const e = C.esc;
 const dialog = $('dialog');
-let data = C.sample(), room = 0, expanded = 1, zh = false, dirty = false, timer;
+let data = C.sample(), room = 0, expanded = 1, zh = location.hash === '#zh', dirty = false, timer;
 const t = (en, cn) => zh ? cn : en;
 const local = s => e(C.label(s,zh));
 const pad = i => String(i+1).padStart(2,'0');
